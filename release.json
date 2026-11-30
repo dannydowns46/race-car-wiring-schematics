@@ -1,6 +1,6 @@
 {
   "revision": "J",
-  "release_id": "2026-11-30-3",
+  "release_id": "2026-11-30-4",
   "release_date": "2026-11-30",
   "engineering_design_date": "2026-11-30",
   "audience": "public",
@@ -12,6 +12,7 @@
     "power_paths": 157
   },
   "changes": [
+    "Owner selects Blue Sea2104/2708 cover for TB1 and Blue Sea2126/2718 cover for TB2; existing electrical assignments/gauges retained",
     "Owner-authorized current assumptions and96in/30in component separations;57psi fuel pressure",
     "2/0AWG starter/return straps;1/0AWG main bus;2AWG alternator;4AWG R3/PD16 feeders",
     "Online Wire sizes & assumptions panel; new-wire gauges distinct from inspected material and unreleased fuse settings",
@@ -40,39 +41,39 @@
       "sha256": "78673820208193af0188c808eee90512d092d77ffe6ef622bb0e4cdf7e2529b9"
     },
     {
-      "name": "Race_Car_Current_Project_RevJ_2026-11-30-3.zip",
-      "bytes": 24952504,
-      "sha256": "ceccfc8c37d3ab0a109e0cc0dda138fed92a0dd20ac5e0516f8e1a6cbd763e2e"
+      "name": "Race_Car_Current_Project_RevJ_2026-11-30-4.zip",
+      "bytes": 24965936,
+      "sha256": "b3110904747bbc59c81c71493573786c030c3d33a95c686b51916a9bce2127a4"
     },
     {
       "name": "Race_Car_RevJ.pdf",
-      "bytes": 3188181,
-      "sha256": "d8029634a914b67e36663d04a518882399779cd6bc56b10da3961f32290e72cc"
+      "bytes": 3191266,
+      "sha256": "f5d2057a1cc82ea42aa68bc26475d36c4e3194bd672ea0137cfcb3663ad691e1"
     },
     {
       "name": "Race_Car_RevJ_Continuous_Wiring.pdf",
-      "bytes": 154962,
-      "sha256": "f2bbfd14e9b0b43d14ae9572b5eafc096eddfb93995667599f1015180fa7a3f5"
+      "bytes": 154971,
+      "sha256": "b4b4ecfd03773acbaa67a590f9dd1137b2da66dc5874aca654df298f676ddfb9"
     },
     {
       "name": "Race_Car_RevJ_Flagged.pdf",
-      "bytes": 3188181,
-      "sha256": "d8029634a914b67e36663d04a518882399779cd6bc56b10da3961f32290e72cc"
+      "bytes": 3191266,
+      "sha256": "f5d2057a1cc82ea42aa68bc26475d36c4e3194bd672ea0137cfcb3663ad691e1"
     },
     {
       "name": "Race_Car_RevJ_Interactive.html",
-      "bytes": 19578449,
-      "sha256": "f5bead95a108b460ac161dacaa139b70faa04be6d3788b16d0131da5d0a96269"
+      "bytes": 19584872,
+      "sha256": "900a55c8dd2a470b5273b9b2861c77ef77b3de491072d2d8c20d5880bd6e7d72"
     },
     {
       "name": "Race_Car_RevJ_Interactive_Viewer.zip",
-      "bytes": 1808702,
-      "sha256": "4e1901a7b123b0683f9fe3ff941f9ea9f2b2a9e115fe48d7082fccfcbeb96cb2"
+      "bytes": 1809424,
+      "sha256": "d50df13bd2607dd2785c9a737a70ebd23a52baf25b87302e6265c2b340b3ddfb"
     },
     {
       "name": "Race_Car_RevJ_Power_Only_Physical_Wiring.pdf",
-      "bytes": 76251,
-      "sha256": "44af94e9e11eef4fb3c0209b06d784b09fd447ccf841fca2a5f7838e7b45d86e"
+      "bytes": 76250,
+      "sha256": "0359b321dbef1870a2731ed58f166309b5255e197a506d52d1733c9e95b0233e"
     },
     {
       "name": "Reference_5V_Budget.tsv",
