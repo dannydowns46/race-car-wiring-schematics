@@ -97,9 +97,8 @@ SP062-E2	W062	4	C115	B4/RET	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Proposed co
 SP062-E2	W062	4	C124	B11/A	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
 SP062-E2	W062	4	C227	SP062-E1	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
 SP062-E2	W062	4	C228	SP062-E3	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
-SP062-E3	W062	3	C118	B7/RET	22	PROPOSED	UNKNOWN	SIZE HOLD	Odd-bank knock/coil low-reference joint. Coil destination and actual donor return size remain held.
-SP062-E3	W062	3	C207	X111/E		HOLD	UNKNOWN	SIZE HOLD	Odd-bank knock/coil low-reference joint. Coil destination and actual donor return size remain held.
-SP062-E3	W062	3	C228	SP062-E2	22	PROPOSED	UNKNOWN	SIZE HOLD	Odd-bank knock/coil low-reference joint. Coil destination and actual donor return size remain held.
+SP062-E3	W062	2	C118	B7/RET	22	PROPOSED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
+SP062-E3	W062	2	C228	SP062-E2	22	PROPOSED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
 SP062-E4	W062	4	C113	B1/B	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
 SP062-E4	W062	4	C125	B30/BN	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
 SP062-E4	W062	4	C229	SP062	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
@@ -108,6 +107,5 @@ SP062-E5	W062	4	C117	B6/RET	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Return join
 SP062-E5	W062	4	C122	M2/RET	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
 SP062-E5	W062	4	C230	SP062-E4	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
 SP062-E5	W062	4	C231	SP062-E6	22	PROPOSED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
-SP062-E6	W062	3	C119	B8/RET	22	PROPOSED	UNKNOWN	SIZE HOLD	Even-bank knock/coil low-reference joint. Coil destination and actual donor return size remain held.
-SP062-E6	W062	3	C210	X113/E		HOLD	UNKNOWN	SIZE HOLD	Even-bank knock/coil low-reference joint. Coil destination and actual donor return size remain held.
-SP062-E6	W062	3	C231	SP062-E5	22	PROPOSED	UNKNOWN	SIZE HOLD	Even-bank knock/coil low-reference joint. Coil destination and actual donor return size remain held.
+SP062-E6	W062	2	C119	B8/RET	22	PROPOSED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
+SP062-E6	W062	2	C231	SP062-E5	22	PROPOSED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.

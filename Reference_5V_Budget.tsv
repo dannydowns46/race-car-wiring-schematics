@@ -1,0 +1,10 @@
+Reference	Device	C25_supply_pins	Planning_mA	Published_typical_mA	Verified_maximum_mA	Basis
+B1	GM12703627 crank sensor	C	20		UNKNOWN	No maximum draw in reviewed exact-part sources; conservative planning allowance.
+B2	GM12591720 cam sensor	A	20		UNKNOWN	No maximum draw in reviewed exact-part sources; conservative planning allowance.
+B6	Stock engine oil-pressure sensor / part unverified	V+	15		UNKNOWN	Owner authorizes mildly conservative provisional value; generic planning assumption, not an exact-part specification.
+B10	C6 accelerator pedal GM19417903 / both tracks	REF1,REF2	10		UNKNOWN	Combined allowance for BOTH supply tracks. Exact sensor current or resistance remains unverified.
+M2	Stock LS3 throttle / position electronics	REF	10		UNKNOWN	Position-sensor electronics only; DBW motor uses separate 12V HBO drive. Exact part/current unknown.
+B11	Haltech HT-010910 fuel pressure	B	15		UNKNOWN	Reviewed manufacturer info sheet identifies 5V/pinout but does not publish supply current; planning allowance.
+B30	Novotechnik RSC-2841-634-211-202 gear sensor	GN	25	15	UNKNOWN	Manufacturer RSC2800-600 datasheet lists15mA TYPICAL no-load at5V, not a guaranteed maximum. 25mA is a planning allowance including margin.
+B31	HGT amplified strain-gauge shift knob	3	30		UNKNOWN	Manufacturer2024 instructions permit regulated5V but do not give current draw. Amplifier/bridge allowance; exact maximum to confirm.
+S50	Haltech HT-010504 TC selector	1	5		UNKNOWN	Manufacturer info sheet requires5V and pull-up OFF but no maximum current found; provisional allowance, measure all detents.
