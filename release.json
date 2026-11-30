@@ -1,22 +1,24 @@
 {
   "revision": "J",
-  "release_id": "2026-11-30",
+  "release_id": "2026-11-30-2",
   "release_date": "2026-11-30",
   "engineering_design_date": "2026-11-30",
   "audience": "public",
   "counts": {
     "sheets": 19,
-    "components": 95,
-    "nets": 116,
-    "full_paths": 301,
-    "power_paths": 158
+    "components": 94,
+    "nets": 115,
+    "full_paths": 300,
+    "power_paths": 157
   },
   "changes": [
+    "S1 removed: C042/W028 connects CARTEK IGN/ECU directly to R3 A13; C065/W035 retired",
+    "Owner MASTER wake, CAN IGNITION ON/OFF and separate START strategy documented; NSP remains unconfigured",
     "Coil power and low-reference paths land at respective cylinder heads; C26 sensor ground remains separate",
     "Documented C25 reference-current inventory; unknown maxima remain explicit and load approval withheld",
     "External D60 starter coil diode and local leads C213/C214 removed per owner; four U3 connections retained",
     "Birds-eye vehicle layout with selectable main tunnel trunk and12 loom groups; circuit layout retained",
-    "Same301 physical records and116 native nets in both layouts",
+    "Same300 physical records and115 native nets in both layouts",
     "Haltech R3/PD16 flying-lead tags and filters",
     "172 separate gauge annotations; actual materials remain unverified",
     "Four-total-end custom joints with 14 explicit linking conductors; original electrical nets retained",
@@ -35,39 +37,39 @@
       "sha256": "602926ac9141c87dd5ab90543e3ded4f8683d4b0c22b92fc5c69eccfdb36749f"
     },
     {
-      "name": "Race_Car_Current_Project_RevJ_2026-11-30.zip",
-      "bytes": 24903219,
-      "sha256": "3464d65f27e5d992dd8bb51510044d942c8a9c7cb9ae26a7f5a3b06a09f1595a"
+      "name": "Race_Car_Current_Project_RevJ_2026-11-30-2.zip",
+      "bytes": 24934595,
+      "sha256": "c761c8737c10dbe594ecf98001238220374ce6eea38a9f80700bcc8e409ad47c"
     },
     {
       "name": "Race_Car_RevJ.pdf",
-      "bytes": 3183580,
-      "sha256": "a9eeb55434f40ae224ba6a318041747554c9ce38b29e761ab1993b669a2e549e"
+      "bytes": 3187090,
+      "sha256": "f1853a34bb53e6cc3f30e661df06c98e5f00e8175461f57f9ac601eb8173c9bf"
     },
     {
       "name": "Race_Car_RevJ_Continuous_Wiring.pdf",
-      "bytes": 155320,
-      "sha256": "ebbf927be2de3361ebfcce2632430c52d833743d0fb4fb863fa37ac950e14957"
+      "bytes": 154917,
+      "sha256": "2e7d170a0d6d870eefccd967147de1fc7cbc4039ed45f2af2d1d6fa42d9484ea"
     },
     {
       "name": "Race_Car_RevJ_Flagged.pdf",
-      "bytes": 3183580,
-      "sha256": "a9eeb55434f40ae224ba6a318041747554c9ce38b29e761ab1993b669a2e549e"
+      "bytes": 3187090,
+      "sha256": "f1853a34bb53e6cc3f30e661df06c98e5f00e8175461f57f9ac601eb8173c9bf"
     },
     {
       "name": "Race_Car_RevJ_Interactive.html",
-      "bytes": 19571679,
-      "sha256": "6e0aea77e7ee54b3b6393dba10685e0b32cfa4b60754cb437972eb1fac55e814"
+      "bytes": 19548137,
+      "sha256": "44236e29958b1b902b177c3d8551bac6bcb0230f01c9e2219e23e101424b2cba"
     },
     {
       "name": "Race_Car_RevJ_Interactive_Viewer.zip",
-      "bytes": 1806615,
-      "sha256": "ad20b79c1bf0757a809b217a1aae7f47f9974e8d3ebc0006f808b3e210ab7e1e"
+      "bytes": 1806417,
+      "sha256": "5b24047f5ac447b68cff46f16c9bdeb2a469b6d8097cf0706a304a614394fd1d"
     },
     {
       "name": "Race_Car_RevJ_Power_Only_Physical_Wiring.pdf",
-      "bytes": 76809,
-      "sha256": "aa04bbcf74bc2aeb26b0597f7a859805a8b5f7fa96511bd5fbda17d149ff4984"
+      "bytes": 76224,
+      "sha256": "e84f3dcf2bcefbe75d4460939e73b81a7aa6bb8fb23985d90ec6546430a1a567"
     },
     {
       "name": "Reference_5V_Budget.tsv",
@@ -81,13 +83,13 @@
     },
     {
       "name": "Supplied_Leads_To_Finish.tsv",
-      "bytes": 55312,
-      "sha256": "499118de7c09c2b31e1172b04aa45b7e889c03c55ee54ff3daed4d245a8299d5"
+      "bytes": 55408,
+      "sha256": "dba2f6e7ff1c9949b6972683240eaba4839532d6b952fc9efab3d7a543a10d78"
     },
     {
       "name": "Wires_To_Provide.tsv",
-      "bytes": 62628,
-      "sha256": "5db0a60e610044cf0ad36b9da6bc3bc9fcd93e12ceeb7c4255687e7b74be65fe"
+      "bytes": 62075,
+      "sha256": "239a034687d3f7f68ad59d55b85bf2101437febb986f7d8c29a28d3856aaa960"
     }
   ],
   "verification": "Current native/physical/viewer validators passed; package CRC and per-file SHA256 checked. Hardware/NSP tests remain open."
