@@ -1,8 +1,8 @@
 {
   "revision": "J",
-  "release_id": "2026-11-30-4",
-  "release_date": "2026-11-30",
-  "engineering_design_date": "2026-11-30",
+  "release_id": "2026-12-02",
+  "release_date": "2026-12-02",
+  "engineering_design_date": "2026-12-02",
   "audience": "public",
   "counts": {
     "sheets": 19,
@@ -12,10 +12,12 @@
     "power_paths": 157
   },
   "changes": [
-    "Owner selects Blue Sea2104/2708 cover for TB1 and Blue Sea2126/2718 cover for TB2; existing electrical assignments/gauges retained",
+    "Physical feeder fuses design selected: F0 250A Class T, F1/F50 100A MIDI498, F2 300A Class T, F3 200A MEGA298, F4 5A ATO/ATC and F5 40A MIDI498",
+    "Main distribution C002/C006 increased to2/0AWG; alternator C013/C024 increased to1/0AWG; all other specified gauges retained",
+    "Latest owner Egis procurement selection synchronized: TB1 6600-404B600A and TB2 6250-600B250A with supplied covers",
+    "Online Fuses & main feeds panel exposes values, selection basis, holder changes and installation requirements; Delta supplied fuses retained",
+    "No electrical pin/net/path IDs or entered measurement/material records changed; installation, prospective fault current and powered commissioning remain unverified",
     "Owner-authorized current assumptions and96in/30in component separations;57psi fuel pressure",
-    "2/0AWG starter/return straps;1/0AWG main bus;2AWG alternator;4AWG R3/PD16 feeders",
-    "Online Wire sizes & assumptions panel; new-wire gauges distinct from inspected material and unreleased fuse settings",
     "S1 removed: C042/W028 connects CARTEK IGN/ECU directly to R3 A13; C065/W035 retired",
     "Owner MASTER wake, CAN IGNITION ON/OFF and separate START strategy documented; NSP remains unconfigured",
     "Coil power and low-reference paths land at respective cylinder heads; C26 sensor ground remains separate",
@@ -36,44 +38,49 @@
       "sha256": "0e80f27ed3a3cdafdef7addd182985135ac892dfee6005f41173e86dd86afaff"
     },
     {
+      "name": "Feeder_Protection_Schedule.tsv",
+      "bytes": 2509,
+      "sha256": "582f5d14feaa0821012b56745a1d2c922ab96d3091e99fe0c52672a930308ccb"
+    },
+    {
       "name": "Other_Connection_References.tsv",
       "bytes": 10008,
       "sha256": "78673820208193af0188c808eee90512d092d77ffe6ef622bb0e4cdf7e2529b9"
     },
     {
-      "name": "Race_Car_Current_Project_RevJ_2026-11-30-4.zip",
-      "bytes": 24965936,
-      "sha256": "b3110904747bbc59c81c71493573786c030c3d33a95c686b51916a9bce2127a4"
+      "name": "Race_Car_Current_Project_RevJ_2026-12-02.zip",
+      "bytes": 24984585,
+      "sha256": "c3ebd4f69e7455432ebafba83b5e983cd57dd4e0a9da045916065bf57564af5d"
     },
     {
       "name": "Race_Car_RevJ.pdf",
-      "bytes": 3191266,
-      "sha256": "f5d2057a1cc82ea42aa68bc26475d36c4e3194bd672ea0137cfcb3663ad691e1"
+      "bytes": 3189986,
+      "sha256": "a8e107d6ca5c60c1ae8820418f8ee10d6f7f9ba9358447be258da2daa0d30c40"
     },
     {
       "name": "Race_Car_RevJ_Continuous_Wiring.pdf",
-      "bytes": 154971,
-      "sha256": "b4b4ecfd03773acbaa67a590f9dd1137b2da66dc5874aca654df298f676ddfb9"
+      "bytes": 154944,
+      "sha256": "590841ca67ac15f46132cbcf4abc2909ffa60e7a79f24dea57df3d1adff126a7"
     },
     {
       "name": "Race_Car_RevJ_Flagged.pdf",
-      "bytes": 3191266,
-      "sha256": "f5d2057a1cc82ea42aa68bc26475d36c4e3194bd672ea0137cfcb3663ad691e1"
+      "bytes": 3189986,
+      "sha256": "a8e107d6ca5c60c1ae8820418f8ee10d6f7f9ba9358447be258da2daa0d30c40"
     },
     {
       "name": "Race_Car_RevJ_Interactive.html",
-      "bytes": 19584872,
-      "sha256": "900a55c8dd2a470b5273b9b2861c77ef77b3de491072d2d8c20d5880bd6e7d72"
+      "bytes": 19582757,
+      "sha256": "470ad40a46c89dd16110eb932a989effa761c3fbf46db642ea87c50587a62e8b"
     },
     {
       "name": "Race_Car_RevJ_Interactive_Viewer.zip",
-      "bytes": 1809424,
-      "sha256": "d50df13bd2607dd2785c9a737a70ebd23a52baf25b87302e6265c2b340b3ddfb"
+      "bytes": 1812482,
+      "sha256": "9d9877f28462dbf24948da3e1e15a3c01cbb250c3379f438b5b14183cdd0d081"
     },
     {
       "name": "Race_Car_RevJ_Power_Only_Physical_Wiring.pdf",
-      "bytes": 76250,
-      "sha256": "0359b321dbef1870a2731ed58f166309b5255e197a506d52d1733c9e95b0233e"
+      "bytes": 76194,
+      "sha256": "ff52d48b15b69c8f60387e08bf63ecdfa776c96fdf08d32c5cb201e0cf2425b3"
     },
     {
       "name": "Reference_5V_Budget.tsv",
@@ -92,8 +99,8 @@
     },
     {
       "name": "Wires_To_Provide.tsv",
-      "bytes": 69176,
-      "sha256": "ac9628b7524c73152426ba54ad3d56ea66199bf6c2c95cc15ce8b565b373da51"
+      "bytes": 68898,
+      "sha256": "97c59738b7ad4a0351092d1aaa9e2dd70ab88b9c155053e0218e0b8fb3191f43"
     }
   ],
   "verification": "Current native/physical/viewer validators passed; package CRC and per-file SHA256 checked. Hardware/NSP tests remain open."
