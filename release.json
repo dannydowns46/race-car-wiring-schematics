@@ -1,8 +1,8 @@
 {
   "revision": "J",
-  "release_id": "2026-12-02",
-  "release_date": "2026-12-02",
-  "engineering_design_date": "2026-12-02",
+  "release_id": "2026-12-03",
+  "release_date": "2026-12-03",
+  "engineering_design_date": "2026-12-03",
   "audience": "public",
   "counts": {
     "sheets": 19,
@@ -12,9 +12,12 @@
     "power_paths": 157
   },
   "changes": [
+    "Owner reports all16 split-list power parts ORDERED; exact fuse/holder and retail Egis bus parts synchronized, including3912B M10 cable studs",
+    "Both buses and fuses except F3 grouped on front tunnel battery plate a few inches from battery; F3 remains at starter per explicit owner choice",
+    "Cole Hersee stays beside starter, with protected10AWG C026 from front F5; no starter-B+ tap",
+    "All electrical endpoints, net/path IDs, gauges and entered physical material/measurement fields unchanged; receipt and powered tests unverified",
     "Physical feeder fuses design selected: F0 250A Class T, F1/F50 100A MIDI498, F2 300A Class T, F3 200A MEGA298, F4 5A ATO/ATC and F5 40A MIDI498",
     "Main distribution C002/C006 increased to2/0AWG; alternator C013/C024 increased to1/0AWG; all other specified gauges retained",
-    "Latest owner Egis procurement selection synchronized: TB1 6600-404B600A and TB2 6250-600B250A with supplied covers",
     "Online Fuses & main feeds panel exposes values, selection basis, holder changes and installation requirements; Delta supplied fuses retained",
     "No electrical pin/net/path IDs or entered measurement/material records changed; installation, prospective fault current and powered commissioning remain unverified",
     "Owner-authorized current assumptions and96in/30in component separations;57psi fuel pressure",
@@ -39,8 +42,8 @@
     },
     {
       "name": "Feeder_Protection_Schedule.tsv",
-      "bytes": 2509,
-      "sha256": "582f5d14feaa0821012b56745a1d2c922ab96d3091e99fe0c52672a930308ccb"
+      "bytes": 3868,
+      "sha256": "56507c7c63cba70a4e7beb78e8aa157fd488fccdceae7794210db274b5f9e641"
     },
     {
       "name": "Other_Connection_References.tsv",
@@ -48,39 +51,39 @@
       "sha256": "78673820208193af0188c808eee90512d092d77ffe6ef622bb0e4cdf7e2529b9"
     },
     {
-      "name": "Race_Car_Current_Project_RevJ_2026-12-02.zip",
-      "bytes": 24984585,
-      "sha256": "c3ebd4f69e7455432ebafba83b5e983cd57dd4e0a9da045916065bf57564af5d"
+      "name": "Race_Car_Current_Project_RevJ_2026-12-03.zip",
+      "bytes": 24997580,
+      "sha256": "fa07c3a0bcc3df1e8a400b629894a24eef0fabed2c6be64b7b4d4534a643e1ea"
     },
     {
       "name": "Race_Car_RevJ.pdf",
-      "bytes": 3189986,
-      "sha256": "a8e107d6ca5c60c1ae8820418f8ee10d6f7f9ba9358447be258da2daa0d30c40"
+      "bytes": 3190034,
+      "sha256": "73d4d342f56d090e62a29a360a2cbf0cf7e9757bb1b72ffdb026024030e8469b"
     },
     {
       "name": "Race_Car_RevJ_Continuous_Wiring.pdf",
-      "bytes": 154944,
-      "sha256": "590841ca67ac15f46132cbcf4abc2909ffa60e7a79f24dea57df3d1adff126a7"
+      "bytes": 154945,
+      "sha256": "4246e0c7b8555ad37c5d902502c081fa3dff3d8695e879c4a0d3cf7ad4ca1f3c"
     },
     {
       "name": "Race_Car_RevJ_Flagged.pdf",
-      "bytes": 3189986,
-      "sha256": "a8e107d6ca5c60c1ae8820418f8ee10d6f7f9ba9358447be258da2daa0d30c40"
+      "bytes": 3190034,
+      "sha256": "73d4d342f56d090e62a29a360a2cbf0cf7e9757bb1b72ffdb026024030e8469b"
     },
     {
       "name": "Race_Car_RevJ_Interactive.html",
-      "bytes": 19582757,
-      "sha256": "470ad40a46c89dd16110eb932a989effa761c3fbf46db642ea87c50587a62e8b"
+      "bytes": 19591623,
+      "sha256": "db83ceb203c1f0b89981ed9dbce02a0c5272837076d7c8dfd158bc12b6632cdc"
     },
     {
       "name": "Race_Car_RevJ_Interactive_Viewer.zip",
-      "bytes": 1812482,
-      "sha256": "9d9877f28462dbf24948da3e1e15a3c01cbb250c3379f438b5b14183cdd0d081"
+      "bytes": 1814491,
+      "sha256": "3a924c38879e0dab4a71cdc442d332f5548b50688be5bf1f648b0c1ea82a9171"
     },
     {
       "name": "Race_Car_RevJ_Power_Only_Physical_Wiring.pdf",
       "bytes": 76194,
-      "sha256": "ff52d48b15b69c8f60387e08bf63ecdfa776c96fdf08d32c5cb201e0cf2425b3"
+      "sha256": "fa33923b63e36345b9935c08283d3964ebf19aaf42a2176cb207062731692074"
     },
     {
       "name": "Reference_5V_Budget.tsv",
