@@ -1,8 +1,8 @@
 Joint	Net	Total_wire_ends	Wire	Other_end	Recommended_AWG	Gauge_status	Nominal_total_mm2	Tool_status	Proposed_location
-SP026	W026	4	C037	J10/11	20	SUPPLIED_BASELINE	2.071	QUALIFICATION REQUIRED	Rear electronics CAN-return joint for R3, PD16 and proposed TPMS receiver. Never bond to chassis.
-SP026	W026	4	C040	J40/22	20	SUPPLIED_BASELINE	2.071	QUALIFICATION REQUIRED	Rear electronics CAN-return joint for R3, PD16 and proposed TPMS receiver. Never bond to chassis.
-SP026	W026	4	C041	U23/6	20	DESIGN_SPECIFIED	2.071	QUALIFICATION REQUIRED	Rear electronics CAN-return joint for R3, PD16 and proposed TPMS receiver. Never bond to chassis.
-SP026	W026	4	C218	SP026-D	20	DESIGN_SPECIFIED	2.071	QUALIFICATION REQUIRED	Rear electronics CAN-return joint for R3, PD16 and proposed TPMS receiver. Never bond to chassis.
+SP026	W026	4	C037	J10/10	20	SUPPLIED_BASELINE	2.071	QUALIFICATION REQUIRED	CAN1 devices return to R3 A10 through C037. Verify aggregate current up to 3 A. Preserve the dedicated PD16 wake supply. No chassis bond.
+SP026	W026	4	C040	J40/22	20	SUPPLIED_BASELINE	2.071	QUALIFICATION REQUIRED	CAN1 devices return to R3 A10 through C037. Verify aggregate current up to 3 A. Preserve the dedicated PD16 wake supply. No chassis bond.
+SP026	W026	4	C041	U23/6	20	DESIGN_SPECIFIED	2.071	QUALIFICATION REQUIRED	CAN1 devices return to R3 A10 through C037. Verify aggregate current up to 3 A. Preserve the dedicated PD16 wake supply. No chassis bond.
+SP026	W026	4	C218	SP026-D	20	DESIGN_SPECIFIED	2.071	QUALIFICATION REQUIRED	CAN1 devices return to R3 A10 through C037. Verify aggregate current up to 3 A. Preserve the dedicated PD16 wake supply. No chassis bond.
 SP032	W032	4	C045	J10/22	20	SUPPLIED_BASELINE	2.071	QUALIFICATION REQUIRED	Rear electronics switched-supply split for proposed nearby TPMS receiver and forward tunnel branches to dash/keypad. Exact supplied bundled leads and routing remain to inspect.
 SP032	W032	4	C046	U10/3	20	DESIGN_SPECIFIED	2.071	QUALIFICATION REQUIRED	Rear electronics switched-supply split for proposed nearby TPMS receiver and forward tunnel branches to dash/keypad. Exact supplied bundled leads and routing remain to inspect.
 SP032	W032	4	C047	U11/PWR	20	DESIGN_SPECIFIED	2.071	QUALIFICATION REQUIRED	Rear electronics switched-supply split for proposed nearby TPMS receiver and forward tunnel branches to dash/keypad. Exact supplied bundled leads and routing remain to inspect.
@@ -34,10 +34,10 @@ CAN2-ENDL	W058	3	C091	J31/L	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Pro
 SP061	W061	3	C094	J11/25	22	SUPPLIED_BASELINE	0.977	QUALIFICATION REQUIRED	R3 reference split into cockpit and engine branches, near ECU behind driver seat.
 SP061	W061	3	C219	SP061-E1	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	R3 reference split into cockpit and engine branches, near ECU behind driver seat.
 SP061	W061	3	C222	SP061-C1	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	R3 reference split into cockpit and engine branches, near ECU behind driver seat.
-SP062	W062	4	C104	J11/26	22	SUPPLIED_BASELINE	1.302	QUALIFICATION REQUIRED	Isolated R3 return split into cockpit and two engine branches. Coil low-reference destinations remain HOLD; no chassis/engine bond.
-SP062	W062	4	C224	SP062-C1	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Isolated R3 return split into cockpit and two engine branches. Coil low-reference destinations remain HOLD; no chassis/engine bond.
-SP062	W062	4	C226	SP062-E1	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Isolated R3 return split into cockpit and two engine branches. Coil low-reference destinations remain HOLD; no chassis/engine bond.
-SP062	W062	4	C229	SP062-E4	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Isolated R3 return split into cockpit and two engine branches. Coil low-reference destinations remain HOLD; no chassis/engine bond.
+SP062	W062	4	C104	HT-SG	22	SUPPLIED_BASELINE	1.302	QUALIFICATION REQUIRED	General C26 signal-ground distribution for cockpit and engine branches. B1, B2, B7 and B8 already return inside the Haltech loom. Keep W062 isolated from chassis and engine.
+SP062	W062	4	C224	SP062-C1	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	General C26 signal-ground distribution for cockpit and engine branches. B1, B2, B7 and B8 already return inside the Haltech loom. Keep W062 isolated from chassis and engine.
+SP062	W062	4	C226	SP062-E1	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	General C26 signal-ground distribution for cockpit and engine branches. B1, B2, B7 and B8 already return inside the Haltech loom. Keep W062 isolated from chassis and engine.
+SP062	W062	4	C229	SP062-E4	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	General C26 signal-ground distribution for cockpit and engine branches. B1, B2, B7 and B8 already return inside the Haltech loom. Keep W062 isolated from chassis and engine.
 SP070	W070	3	C134	J12/1	12	SUPPLIED_BASELINE	7.471	LARGER TOOL/SPLICE REQUIRED	Engine injector-only bank split; retain OEM bank looms and isolate donor coil/feed ties.
 SP070	W070	3	C211	CUT-INJ-ODD-PWR	14	DESIGN_SPECIFIED	7.471	LARGER TOOL/SPLICE REQUIRED	Engine injector-only bank split; retain OEM bank looms and isolate donor coil/feed ties.
 SP070	W070	3	C212	CUT-INJ-EVEN-PWR	14	DESIGN_SPECIFIED	7.471	LARGER TOOL/SPLICE REQUIRED	Engine injector-only bank split; retain OEM bank looms and isolate donor coil/feed ties.
@@ -89,23 +89,15 @@ SP062-C1	W062	4	C225	SP062-C2	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	P
 SP062-C2	W062	3	C126	B31/1	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Control branch return joint for TC selector and shift-knob electronics.
 SP062-C2	W062	3	C217	S50/3	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Control branch return joint for TC selector and shift-knob electronics.
 SP062-C2	W062	3	C225	SP062-C1	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Control branch return joint for TC selector and shift-knob electronics.
-SP062-E1	W062	4	C114	B2/B	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed engine sensor group A: cam and intake-air branches; exact intake-air position open.
-SP062-E1	W062	4	C116	B5/2	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed engine sensor group A: cam and intake-air branches; exact intake-air position open.
-SP062-E1	W062	4	C226	SP062	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed engine sensor group A: cam and intake-air branches; exact intake-air position open.
-SP062-E1	W062	4	C227	SP062-E2	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed engine sensor group A: cam and intake-air branches; exact intake-air position open.
-SP062-E2	W062	4	C115	B4/RET	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
-SP062-E2	W062	4	C124	B11/A	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
-SP062-E2	W062	4	C227	SP062-E1	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
-SP062-E2	W062	4	C228	SP062-E3	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
-SP062-E3	W062	2	C118	B7/RET	22	DESIGN_SPECIFIED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
-SP062-E3	W062	2	C228	SP062-E2	22	DESIGN_SPECIFIED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
-SP062-E4	W062	4	C113	B1/B	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
-SP062-E4	W062	4	C125	B30/BN	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
-SP062-E4	W062	4	C229	SP062	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
-SP062-E4	W062	4	C230	SP062-E5	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Rear sensor return joint for crank and transaxle gear-position sensor.
-SP062-E5	W062	4	C117	B6/RET	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
-SP062-E5	W062	4	C122	M2/RET	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
-SP062-E5	W062	4	C230	SP062-E4	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
-SP062-E5	W062	4	C231	SP062-E6	22	DESIGN_SPECIFIED	1.302	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
-SP062-E6	W062	2	C119	B8/RET	22	DESIGN_SPECIFIED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
-SP062-E6	W062	2	C231	SP062-E5	22	DESIGN_SPECIFIED	0.651	QUALIFICATION REQUIRED	Knock sensor return and retained sensor-return links; coil returns removed to head. No engine bond on this joint.
+SP062-E1	W062	3	C116	B5/2	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	IAT return and onward link to coolant and fuel pressure. The cam sensor uses the black conductor inside its own cable.
+SP062-E1	W062	3	C226	SP062	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	IAT return and onward link to coolant and fuel pressure. The cam sensor uses the black conductor inside its own cable.
+SP062-E1	W062	3	C227	SP062-E2	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	IAT return and onward link to coolant and fuel pressure. The cam sensor uses the black conductor inside its own cable.
+SP062-E2	W062	3	C115	B4/RET	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
+SP062-E2	W062	3	C124	B11/A	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
+SP062-E2	W062	3	C227	SP062-E1	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Proposed coolant/fuel-pressure return breakout; chassis/engine removal boundary open.
+SP062-E4	W062	3	C125	B30/BN	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Gear-position return and onward link to oil pressure and throttle. The crank sensor uses the black conductor inside its own cable.
+SP062-E4	W062	3	C229	SP062	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Gear-position return and onward link to oil pressure and throttle. The crank sensor uses the black conductor inside its own cable.
+SP062-E4	W062	3	C230	SP062-E5	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Gear-position return and onward link to oil pressure and throttle. The crank sensor uses the black conductor inside its own cable.
+SP062-E5	W062	3	C117	B6/RET	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
+SP062-E5	W062	3	C122	M2/RET	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.
+SP062-E5	W062	3	C230	SP062-E4	22	DESIGN_SPECIFIED	0.977	QUALIFICATION REQUIRED	Return joint for rearward throttle and stock valley oil-pressure sensor.

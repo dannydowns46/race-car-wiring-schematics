@@ -1,8 +1,8 @@
 {
   "revision": "J",
-  "release_id": "2026-12-03",
-  "release_date": "2026-12-03",
-  "engineering_design_date": "2026-12-03",
+  "release_id": "2026-12-13",
+  "release_date": "2026-12-13",
+  "engineering_design_date": "2026-12-13",
   "audience": "public",
   "counts": {
     "sheets": 19,
@@ -12,33 +12,16 @@
     "power_paths": 157
   },
   "changes": [
-    "Owner reports all16 split-list power parts ORDERED; exact fuse/holder and retail Egis bus parts synchronized, including3912B M10 cable studs",
-    "Both buses and fuses except F3 grouped on front tunnel battery plate a few inches from battery; F3 remains at starter per explicit owner choice",
-    "Cole Hersee stays beside starter, with protected10AWG C026 from front F5; no starter-B+ tap",
-    "All electrical endpoints, net/path IDs, gauges and entered physical material/measurement fields unchanged; receipt and powered tests unverified",
-    "Physical feeder fuses design selected: F0 250A Class T, F1/F50 100A MIDI498, F2 300A Class T, F3 200A MEGA298, F4 5A ATO/ATC and F5 40A MIDI498",
-    "Main distribution C002/C006 increased to2/0AWG; alternator C013/C024 increased to1/0AWG; all other specified gauges retained",
-    "Online Fuses & main feeds panel exposes values, selection basis, holder changes and installation requirements; Delta supplied fuses retained",
-    "No electrical pin/net/path IDs or entered measurement/material records changed; installation, prospective fault current and powered commissioning remain unverified",
-    "Owner-authorized current assumptions and96in/30in component separations;57psi fuel pressure",
-    "S1 removed: C042/W028 connects CARTEK IGN/ECU directly to R3 A13; C065/W035 retired",
-    "Owner MASTER wake, CAN IGNITION ON/OFF and separate START strategy documented; NSP remains unconfigured",
-    "Coil power and low-reference paths land at respective cylinder heads; C26 sensor ground remains separate",
-    "Documented C25 reference-current inventory; unknown maxima remain explicit and load approval withheld",
-    "External D60 starter coil diode and local leads C213/C214 removed per owner; four U3 connections retained",
-    "Birds-eye vehicle layout with selectable main tunnel trunk and12 loom groups; circuit layout retained",
-    "Same300 physical records and115 native nets in both layouts",
-    "Haltech R3/PD16 flying-lead tags and filters",
-    "All109 MAKE paths have numeric gauge specifications; extension sizes defined and factory wideband/OEM/Delta wiring retained",
-    "Four-total-end custom joints with 14 explicit linking conductors; original electrical nets retained",
-    "Owner CAD walkthrough component locations and proposed tunnel/branch routes; no measured cuts",
-    "Three power splice groups require larger qualified tooling than budget 6mm2 envelope"
+    "Document the four HT-183200 Rev C shielded cables on sheet 5, in Shielded_Cables.tsv and in both interactive layouts. Trace each signal and black return together.",
+    "Assign R3 A10 to CAN1 return and A11 to ECU-end shields and CAN2 ground. Keep black returns on C26 inside the supplied loom.",
+    "Retire two field splices and C228/C231. Preserve identifiers and material records for retained paths. Updated work lists cover 103 MAKE paths and 84 supplied leads.",
+    "Retain separate crank and cam 5 V feeds. Require a disconnected-loom continuity check and A18 starter-output isolation before power."
   ],
   "files": [
     {
       "name": "Existing_Loom_And_Cable_Paths.tsv",
-      "bytes": 43600,
-      "sha256": "0e80f27ed3a3cdafdef7addd182985135ac892dfee6005f41173e86dd86afaff"
+      "bytes": 44961,
+      "sha256": "238795b17d04b195f6d903f4983f5f1efc13b6754d6bbbc503d3b0d654593a53"
     },
     {
       "name": "Feeder_Protection_Schedule.tsv",
@@ -51,39 +34,39 @@
       "sha256": "78673820208193af0188c808eee90512d092d77ffe6ef622bb0e4cdf7e2529b9"
     },
     {
-      "name": "Race_Car_Current_Project_RevJ_2026-12-03.zip",
-      "bytes": 24997580,
-      "sha256": "fa07c3a0bcc3df1e8a400b629894a24eef0fabed2c6be64b7b4d4534a643e1ea"
+      "name": "Race_Car_Current_Project_RevJ_2026-12-13.zip",
+      "bytes": 6006443,
+      "sha256": "25edef4185f5e4801fcd942c4f99296e6cc78004dd1cf190d92839e4679b4315"
     },
     {
       "name": "Race_Car_RevJ.pdf",
-      "bytes": 3190034,
-      "sha256": "73d4d342f56d090e62a29a360a2cbf0cf7e9757bb1b72ffdb026024030e8469b"
+      "bytes": 760691,
+      "sha256": "b6864957e090fe2ddaa16a0b684e467340f1fbd2b4356573956b093970eb9caf"
     },
     {
       "name": "Race_Car_RevJ_Continuous_Wiring.pdf",
-      "bytes": 154945,
-      "sha256": "4246e0c7b8555ad37c5d902502c081fa3dff3d8695e879c4a0d3cf7ad4ca1f3c"
+      "bytes": 156453,
+      "sha256": "d477400fb527eb070e75fbb91a599e4e7787aa00530edbbcd26b80640e192037"
     },
     {
       "name": "Race_Car_RevJ_Flagged.pdf",
-      "bytes": 3190034,
-      "sha256": "73d4d342f56d090e62a29a360a2cbf0cf7e9757bb1b72ffdb026024030e8469b"
+      "bytes": 760691,
+      "sha256": "b6864957e090fe2ddaa16a0b684e467340f1fbd2b4356573956b093970eb9caf"
     },
     {
       "name": "Race_Car_RevJ_Interactive.html",
-      "bytes": 19591623,
-      "sha256": "db83ceb203c1f0b89981ed9dbce02a0c5272837076d7c8dfd158bc12b6632cdc"
+      "bytes": 3342030,
+      "sha256": "4870602952cd79b06ab0e61bdb93072118c71909994ff0c9c7f105bc6795815c"
     },
     {
       "name": "Race_Car_RevJ_Interactive_Viewer.zip",
-      "bytes": 1814491,
-      "sha256": "3a924c38879e0dab4a71cdc442d332f5548b50688be5bf1f648b0c1ea82a9171"
+      "bytes": 1219027,
+      "sha256": "cce8ce39197d747a1ebaa91d5f89c8abadc6c2afde07f139ad8abc9d0d1b101c"
     },
     {
       "name": "Race_Car_RevJ_Power_Only_Physical_Wiring.pdf",
-      "bytes": 76194,
-      "sha256": "fa33923b63e36345b9935c08283d3964ebf19aaf42a2176cb207062731692074"
+      "bytes": 76367,
+      "sha256": "3c024e3190f82aa1a18aa15273afd6c4b3a20287762f142081193f7f78828ed2"
     },
     {
       "name": "Reference_5V_Budget.tsv",
@@ -91,19 +74,34 @@
       "sha256": "0415be2fe4e69bc294e2ff59f42e402dc131ce50dc7427aa708acc329682120d"
     },
     {
+      "name": "RevJ_Controls_References_2026-12-13.zip",
+      "bytes": 5921358,
+      "sha256": "7691fdc9e7ee820818218c4c845498777dbc6a49e8176c236a6838ae430ae312"
+    },
+    {
+      "name": "RevJ_Sensors_References_2026-12-13.zip",
+      "bytes": 5325002,
+      "sha256": "130538b551568eac57ab000144197ceeb2e4b04d729740bc636cd61ccb025c48"
+    },
+    {
+      "name": "Shielded_Cables.tsv",
+      "bytes": 1672,
+      "sha256": "c0705a5b4379718ed2b6653e490f20a166d6ee2a4a78248e72b9ddfcb6c6193a"
+    },
+    {
       "name": "Splice_Connections.tsv",
-      "bytes": 19637,
-      "sha256": "4f28d2ea4af840b8f8eda32e7b25cef7e7b408dceeffc6a6959c39fb4d1e71d6"
+      "bytes": 18815,
+      "sha256": "506ed44fcb8c0ba843c941218acfe6b58853ea7a3378893948e017b94cd27b72"
     },
     {
       "name": "Supplied_Leads_To_Finish.tsv",
-      "bytes": 65390,
-      "sha256": "2c513f061c9a84aaa923e58d33197fe02e6aad4ce08f2e5607743197001b3f5c"
+      "bytes": 68305,
+      "sha256": "b1a470b8ed5177d34d93fa62fc05a67c981f503d42842b2ad562fa4103f2e754"
     },
     {
       "name": "Wires_To_Provide.tsv",
-      "bytes": 68898,
-      "sha256": "97c59738b7ad4a0351092d1aaa9e2dd70ab88b9c155053e0218e0b8fb3191f43"
+      "bytes": 65436,
+      "sha256": "db3f24b6b027b7be63a7a5e45f027692671da5e6d744c6a2fb02ab8830ef4993"
     }
   ],
   "verification": "Current native/physical/viewer validators passed; package CRC and per-file SHA256 checked. Hardware/NSP tests remain open."
