@@ -1,6 +1,6 @@
 {
   "revision": "J",
-  "release_id": "2026-12-13-2",
+  "release_id": "2026-12-13-3",
   "release_date": "2026-12-13",
   "engineering_design_date": "2026-12-13",
   "audience": "public",
@@ -12,7 +12,7 @@
     "power_paths": 157
   },
   "changes": [
-    "Center the diagram and highlighted conductors together when tracing a sensor pair in embedded browsers.",
+    "Keep selected sensor pairs centered when restoring a hidden viewer or resizing the drawing.",
     "Document the four HT-183200 Rev C shielded cables on sheet 5, in Shielded_Cables.tsv and in both interactive layouts. Trace each signal and black return together.",
     "Assign R3 A10 to CAN1 return and A11 to ECU-end shields and CAN2 ground. Keep black returns on C26 inside the supplied loom.",
     "Retire two field splices and C228/C231. Preserve identifiers and material records for retained paths. Updated work lists cover 103 MAKE paths and 84 supplied leads.",
@@ -35,9 +35,9 @@
       "sha256": "78673820208193af0188c808eee90512d092d77ffe6ef622bb0e4cdf7e2529b9"
     },
     {
-      "name": "Race_Car_Current_Project_RevJ_2026-12-13-2.zip",
-      "bytes": 6006780,
-      "sha256": "1148a6bfe23749ab060053128cf7e365f432829283d4a89c9fe2659a5b2911be"
+      "name": "Race_Car_Current_Project_RevJ_2026-12-13-3.zip",
+      "bytes": 6010437,
+      "sha256": "f71b93d0906ba454165082486e42532ed2656006cb2f644baaf8dc062ddf20f6"
     },
     {
       "name": "Race_Car_RevJ.pdf",
@@ -56,13 +56,13 @@
     },
     {
       "name": "Race_Car_RevJ_Interactive.html",
-      "bytes": 3342215,
-      "sha256": "a49013faa54e546e5cc288c5641a0df5cc4dd3664fea8f9a5b431be6e852d56c"
+      "bytes": 3342608,
+      "sha256": "ad11488975f547bc2e6fd3e657d76718f5e0bf661315fb58bc87e9a20a28108a"
     },
     {
       "name": "Race_Car_RevJ_Interactive_Viewer.zip",
-      "bytes": 1219099,
-      "sha256": "5317b15959d1d0851c329aefb93e3cf55ad607792d1cf797ffb2720c935657be"
+      "bytes": 1219292,
+      "sha256": "d055ac9e722181ecbe0764872cc13ff07eca70752728eae594dc9f446fe09dc9"
     },
     {
       "name": "Race_Car_RevJ_Power_Only_Physical_Wiring.pdf",
